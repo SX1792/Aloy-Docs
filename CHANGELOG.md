@@ -4,8 +4,9 @@ What changed in each Aloy release, newest first.
 
 ## v0.7.1 — 2026-12-01
 
-Corrections to Setup, invitations and new workspaces, found in the first
-sign-ups on v0.7.0. Aloy email now comes from Aloy.
+Corrections to Setup, invitations and new workspaces.
+
+We found them in the first sign-ups on v0.7.0. Aloy email now comes from Aloy.
 
 ### Changed
 
@@ -32,6 +33,8 @@ sign-ups on v0.7.0. Aloy email now comes from Aloy.
   panel is open.
 
 ## v0.7.0 — 2026-12-01
+
+Donna, Account Health, Credits and a new sign-up.
 
 Donna now answers in your AI sessions, Account Health shows who matters at each
 account, and you can pay for Aloy with Credits. Signing up is new: sign in with
@@ -111,6 +114,8 @@ through your organization, your first workspace and your team.
   **Start Setup** at once; before, it could turn dark until you reloaded it.
 
 ## v0.6.0 — 2026-11-26
+
+Organizations, a new account page and the Expansion Pipeline.
 
 Your company is now an organization in Aloy that can hold several workspaces
 and shares one Credit balance. This release also brings a new account page,
@@ -207,6 +212,8 @@ a clearer layout on every page.
   English; the Slack connection page and several older pages are in English.
 
 ## v0.5.0 — 2026-11-26
+
+A new workspace layout, and properties for your records.
 
 This release brings a new workspace layout and one word for the values that
 describe your records: property. Accounts and Contacts now show only the
