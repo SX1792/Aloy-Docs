@@ -24,6 +24,28 @@ Weiterleitungseinstellungen deines E-Mail-Anbieters.
 2. Leite deine Support-Adresse in deinem E-Mail-Anbieter an diese Adresse weiter. Das Panel
    verlinkt die Anleitungen für Google Workspace und Microsoft 365.
 
+### Wenn deine Support-Adresse eine Google-Gruppe ist
+
+Viele Teams nutzen eine Google-Gruppe für `support@deinefirma.de`. Für diese Schritte brauchst du
+einen Google-Workspace-Admin (Super Admin oder Groups Admin). Die Menünamen stehen hier so,
+wie Google sie in der englischen Oberfläche zeigt.
+
+1. Öffne in der Google Admin-Konsole **Apps › Google Workspace › Groups for Business** und
+   schalte beides ein: Gruppeninhaber dürfen E-Mails von außerhalb der Organisation zulassen,
+   und Gruppeninhaber dürfen externe Mitglieder zulassen.
+2. Öffne in Google Groups deine Support-Gruppe und dann **Group settings**. Setze **Who can post**
+   auf **Anyone on the web**, schalte **Allow external members** ein und setze **Post replies to**
+   auf **Sender chooses recipient**.
+3. Öffne **Members › Add members**. Füge die Aloy-Weiterleitungsadresse ein, schalte **Directly add
+   members** ein und setze das Abo auf **Each email**.
+
+Wenn die Test-E-Mail unten nicht ankommt, sieh in den **Pending messages** der Gruppe
+nach: Der Spamfilter der Gruppe kann E-Mails von externen Absendern zurückhalten.
+
+Wenn die Domain eines Kunden eine strenge E-Mail-Richtlinie hat, leitet Google seine E-Mail als
+„Name via Support" weiter. Aloy nimmt den Kunden dann aus der Antwortadresse, sodass das Issue
+trotzdem beim Kunden ist.
+
 ## Eine Test-E-Mail senden
 
 1. Wähle in Schritt 3 des Panels **Send one for me**. Aloy sendet eine Test-E-Mail an deine

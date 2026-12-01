@@ -24,6 +24,27 @@ your email provider.
 2. In your email provider, forward your support address to that address. The panel links to
    the guides for Google Workspace and Microsoft 365.
 
+### When your support address is a Google Group
+
+Many teams use a Google Group for `support@yourcompany.com`. You need a Google Workspace
+admin (Super Admin or Groups Admin) for these steps.
+
+1. In the Google Admin console, open **Apps › Google Workspace › Groups for Business** and turn
+   on both: group owners can allow incoming email from outside the organization, and group
+   owners can allow external members.
+2. In Google Groups, open your support group and then **Group settings**. Set **Who can post** to
+   **Anyone on the web**, turn on **Allow external members**, and set **Post replies to** to
+   **Sender chooses recipient**.
+3. Open **Members › Add members**. Paste the Aloy forwarding address, turn on **Directly add
+   members**, and set the subscription to **Each email**.
+
+If the test email below does not arrive, look in the group's **Pending messages**: the group's
+spam filter can hold email from outside senders.
+
+When a customer's domain has a strict email policy, Google sends their email on as
+"Name via Support". Aloy then takes the customer from the reply address, so the issue is still
+on the customer.
+
 ## Send a test email
 
 1. In step 3 of the panel, select **Send one for me**. Aloy sends a test email to your

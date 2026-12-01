@@ -2,6 +2,21 @@
 
 What changed in each Aloy release, newest first.
 
+## v0.7.2 — 2026-12-01
+
+Small improvements to the login page and the invitation email.
+
+### Changed
+
+- **"What's new in Aloy" lists releases.** The login and sign-up pages show
+  one line for each release: its version, its date and a short summary. Select
+  a release to read its full notes on the Aloy website.
+- **The invitation email shows the Aloy logo.** It showed the name as text.
+
+### Fixed
+
+- The list "What's new in Aloy" no longer shows formatting characters.
+
 ## v0.7.1 — 2026-12-01
 
 Corrections to Setup, invitations and new workspaces.
@@ -260,9 +275,10 @@ properties Aloy needs, and workflows can react to any Account property.
 
 ## v0.4.0 — 2026-10-06
 
-This release changes how Aloy is authorized in Slack. Aloy asks for its full
-set of Slack app permissions one time, and administrators can renew that
-authorization without disconnecting.
+A simpler way to authorize Aloy in Slack.
+
+Aloy asks for its full set of Slack app permissions one time. Administrators
+can renew that authorization without disconnecting.
 
 ### Added
 
