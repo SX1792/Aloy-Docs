@@ -1,0 +1,71 @@
+---
+title: Connect Slack
+description: Connect your Slack workspace and sort its channels, so conversations in customer channels land in Aloy on the right account.
+---
+
+Connect your Slack workspace so conversations in shared customer channels land in Aloy,
+linked to the account they belong to.
+
+:::note[Before you start]
+- You need the admin role in your Aloy workspace.
+- A Slack workspace admin must approve the Aloy app. Slack shows the full list of
+  permissions before you approve.
+:::
+
+## Connect your Slack workspace
+
+1. In Aloy, open **Settings**. Under **Connections**, select **Channels**, then the **Slack** tab.
+2. Select **Connect Slack**.
+3. In Slack, check the permissions and approve them.
+4. Slack sends you back to Aloy. Aloy shows **Slack connected.**, and the Slack tab shows
+   the name of your Slack workspace.
+
+{/* screenshot needed: Settings › Connections › Channels, Slack tab, connected */}
+
+## Add your customer channels
+
+Aloy reads only the channels that the Aloy bot is in.
+
+1. On the **Slack** tab, select **Add channels**.
+2. Select the public channels that Aloy should join, then select **Add channel** (or
+   **Add 2 channels**, for example). If a channel is not in the list, select **Refresh list**.
+3. For a private channel, open the channel in Slack and send `/invite @Aloy`.
+
+New channels show under **New channels**. Aloy does not read a channel until you pick its type.
+
+## Pick the type of each channel
+
+For each channel under **New channels**, pick a type:
+
+- **Customer**: a channel with one customer. Aloy links its conversations to one account.
+- **Internal**: a channel of your team.
+- **Triage**: a channel where Aloy posts new issues for your team. Aloy finds the account
+  for each conversation.
+
+When Aloy finds the account from the channel name, for example `#aloy-meets-langdock` for
+the account Langdock, the row shows **Looks like a customer channel for** and the account.
+Select **Customer** to link the channel to that account. When Aloy has no suggestion,
+select **Customer** and pick the account.
+
+Select **Ignore** for a channel that Aloy should not read. To get it back, open
+**Add channels** and select **Bring back** under **Ignored**.
+
+{/* screenshot needed: the Slack tab with New channels and Customer channels */}
+
+## Change a channel later
+
+- To link a customer channel to a different account, select the account in the
+  **Account** column of **Customer channels**.
+- Open the **···** menu of a channel to change its **Type**, to **Pause reading** or
+  **Resume reading**, or to **Unlink account**.
+- Select **Account view** to see the channels of each account.
+
+## Reauthorize or disconnect
+
+On the **Slack** tab, open **Manage**:
+
+- **Reauthorize Slack** asks Slack again for Aloy's permissions, for the same Slack
+  workspace. If you cancel, the connection stays as it is.
+- **Refresh channel list** reads the channels of your Slack workspace again.
+- **Disconnect Slack** stops all Slack integrations and notifications. You can select
+  **Undo** for a few seconds.

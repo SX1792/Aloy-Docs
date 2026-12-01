@@ -1,0 +1,72 @@
+---
+title: Slack verbinden
+description: Verbinde deinen Slack-Workspace und sortiere seine Kanäle, damit Gespräche aus Kundenkanälen in Aloy beim richtigen Account landen.
+---
+
+Verbinde deinen Slack-Workspace, damit Gespräche aus geteilten Kundenkanälen in Aloy landen,
+verknüpft mit dem Account, zu dem sie gehören.
+
+:::note[Bevor du startest]
+- Du brauchst die Admin-Rolle in deinem Aloy-Workspace.
+- Eine Admin-Person des Slack-Workspace muss die Aloy-App freigeben. Slack zeigt dir vor
+  der Freigabe alle Berechtigungen.
+:::
+
+## Slack-Workspace verbinden
+
+1. Öffne in Aloy **Settings**. Wähle unter **Connections** den Punkt **Channels** und dann den Tab **Slack**.
+2. Wähle **Connect Slack**.
+3. Prüfe in Slack die Berechtigungen und gib sie frei.
+4. Slack schickt dich zurück zu Aloy. Aloy zeigt **Slack connected.**, und der Tab Slack
+   zeigt den Namen deines Slack-Workspace.
+
+{/* screenshot needed: Settings › Connections › Channels, Slack tab, connected */}
+
+## Kundenkanäle hinzufügen
+
+Aloy liest nur die Kanäle, in denen der Aloy-Bot ist.
+
+1. Wähle im Tab **Slack** den Button **Add channels**.
+2. Wähle die öffentlichen Kanäle, denen Aloy beitreten soll, und dann **Add channel** (oder
+   zum Beispiel **Add 2 channels**). Wenn ein Kanal fehlt, wähle **Refresh list**.
+3. Bei einem privaten Kanal öffnest du den Kanal in Slack und sendest `/invite @Aloy`.
+
+Neue Kanäle erscheinen unter **New channels**. Aloy liest einen Kanal erst, wenn du seinen
+Typ wählst.
+
+## Den Typ jedes Kanals wählen
+
+Wähle für jeden Kanal unter **New channels** einen Typ:
+
+- **Customer**: ein Kanal mit einem Kunden. Aloy verknüpft seine Gespräche mit einem Account.
+- **Internal**: ein Kanal deines Teams.
+- **Triage**: ein Kanal, in dem Aloy neue Issues für dein Team postet. Aloy findet den
+  Account für jedes Gespräch.
+
+Wenn Aloy den Account am Kanalnamen erkennt, zum Beispiel `#aloy-meets-langdock` für den
+Account Langdock, zeigt die Zeile **Looks like a customer channel for** und den Account.
+Wähle **Customer**, um den Kanal mit diesem Account zu verknüpfen. Wenn Aloy keinen
+Vorschlag hat, wähle **Customer** und dann den Account.
+
+Wähle **Ignore** für einen Kanal, den Aloy nicht lesen soll. Um ihn zurückzuholen, öffne
+**Add channels** und wähle unter **Ignored** den Punkt **Bring back**.
+
+{/* screenshot needed: the Slack tab with New channels and Customer channels */}
+
+## Einen Kanal später ändern
+
+- Um einen Kundenkanal mit einem anderen Account zu verknüpfen, wähle den Account in der
+  Spalte **Account** unter **Customer channels**.
+- Öffne das Menü **···** eines Kanals, um seinen **Type** zu ändern, um **Pause reading**
+  oder **Resume reading** zu wählen oder um **Unlink account** zu wählen.
+- Wähle **Account view**, um die Kanäle jedes Accounts zu sehen.
+
+## Erneut autorisieren oder trennen
+
+Öffne im Tab **Slack** das Menü **Manage**:
+
+- **Reauthorize Slack** fragt Slack erneut nach den Berechtigungen von Aloy, für denselben
+  Slack-Workspace. Wenn du abbrichst, bleibt die Verbindung, wie sie ist.
+- **Refresh channel list** liest die Kanäle deines Slack-Workspace erneut.
+- **Disconnect Slack** beendet alle Slack-Integrationen und Benachrichtigungen. Ein paar
+  Sekunden lang kannst du **Undo** wählen.

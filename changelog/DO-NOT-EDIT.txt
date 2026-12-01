@@ -1,0 +1,5 @@
+This folder is generated. Do not edit it here.
+
+Each Aloy release writes it to changelog/ in the public repository
+SX1792/aloy-docs, one file per release. The website's daily docs job copies it
+to src/content/changelog/. A hand edit is overwritten.

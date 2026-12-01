@@ -1,0 +1,33 @@
+---
+title: Feature Requests mit einem Formular sammeln
+description: Mach ein Formular zum Feature-Request-Formular, damit jede Antwort unter Feature requests erscheint.
+---
+
+Ein Formular kann Feature Requests sammeln. Jede Antwort öffnet dann wie gewohnt ein Issue
+und legt zusätzlich einen Feature Request an. Wenn Aloy den Account der absendenden Person
+kennt, zeigt der Feature Request ihn, damit du siehst, welche Kunden was wünschen.
+
+:::note[Bevor du startest]
+Du brauchst die Admin-Rolle in deinem Aloy-Workspace.
+:::
+
+## Ein Formular zum Feature-Request-Formular machen
+
+1. Öffne in Aloy **Settings**. Wähle unter **Connections** den Punkt **Channels** und dann den Tab **Forms**.
+2. Wähle ein Formular zum Bearbeiten, oder wähle **New form**.
+3. Schalte **Feature request form** ein.
+4. Wähle **Save changes** (oder **Create form**).
+
+In der Liste der Formulare zeigt **Answers go to** für dieses Formular jetzt **Feature requests**.
+
+{/* screenshot needed: Settings › Connections › Channels, Tab Forms, Formular-Panel mit Feature request form an */}
+
+## Was mit einer Antwort passiert
+
+- Aloy öffnet für die Antwort ein Issue, wie bei jedem Formular.
+- Aloy legt einen Feature Request an. Sein Titel ist der Betreff der Antwort, seine
+  Beschreibung die Nachricht.
+- Das Issue ist der Nachweis des Feature Requests. Wenn Aloy den Account der absendenden
+  Person kennt, zeigt der Feature Request diesen Account.
+
+Die Feature Requests findest du in der Seitenleiste unter **Product** und dann **Feature requests**.

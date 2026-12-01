@@ -1,0 +1,6 @@
+This folder is generated. Do not edit it here.
+
+Each Aloy release writes it to content/ in the public repository
+SX1792/aloy-docs. The website's daily docs job copies it to src/content/docs/
+and replaces the docs redirects in firebase.json and firebase.staging.json.
+A hand edit is overwritten.
